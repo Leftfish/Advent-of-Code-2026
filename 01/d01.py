@@ -8,11 +8,10 @@ def parse_data(data):
     return list(map(int, data.splitlines()))
 
 def top_n(ids, k):
-    return prod([item[0] for item in heapq.nlargest(k, Counter(ids).items(), key=lambda i: i[1])])
+    return prod([item[0] for item in Counter(ids).most_common(k)])
 
 def bottom_n(ids, k):
     return prod([item[0] for item in heapq.nsmallest(k, Counter(ids).items(), key=lambda i: i[1])])
-
 
 DAY = 1
 TEST_DATA = '''57

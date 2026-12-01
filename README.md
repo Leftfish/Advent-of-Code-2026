@@ -1,0 +1,26 @@
+# Advent of Code 2026
+
+For the ninth time I tried to find out how far I could make it in [Advent of Code](https://adventofcode.com/2025/). Results for previous editions:
+* 2018: 9 days
+* 2019: 13 days
+* [2020](https://github.com/Leftfish/Advent-of-Code-2020): 25 days for the first time!
+* [2021](https://github.com/Leftfish/Advent-of-Code-2021): 25 days for the second time!
+* [2022](https://github.com/Leftfish/Advent-of-Code-2022): 25 days for the third time!
+* [2023](https://github.com/Leftfish/Advent-of-Code-2023): 25 days for the fourth time!
+* [2024](https://github.com/Leftfish/Advent-of-Code-2024): 25 days for the fifth time!
+* [2025](https://github.com/Leftfish/Advent-of-Code-2025): it was shorter, so just 12 days, but finished for the sixth time!
+
+And here we go again.
+
+Self-imposed rules for LLM usage:
+1) The use of AI is limited but not excluded.
+2) AI inline autocomplete is DISABLED.
+3) AI may be used as a rubber duck or turbocharged Stack Overflow/wikipedia to look up for algorithms etc.
+4) AI may not be used to solve the entire task.
+5) AI may not be used before honest attempts to solve the task without external information (i.e., before running into a brick wall). If in the previous years I would have given up and looked up how others solve it, I can instead try to use an LLM to get to a solution.
+6) AI may be used more freely to improve the solution after getting a star, if that amounts to me learning something new.
+7) AI-generated code must be re-written to understand what each line does, so no blatant copy-pasting.
+
+Things I **L**earned, **R**evised or **I**mproved at in 2026, as well as AI usage log (**H** when it helped get at least one star, **U** when I used it to upgrade the solution after getting the stars without AI, **N** when no AI tools were used):
+
+* [Day 1 Python](01/d01.py) **N** : heapq.nlargest and heapq.smallest (**L**)

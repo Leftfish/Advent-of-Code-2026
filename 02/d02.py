@@ -2,7 +2,7 @@ import os
 
 DAY = 2
 
-PATTERN = {p: l for l, p in enumerate('roygbv')}
+PATTERN = {k: v for v, k in enumerate('roygbv')}
 
 def move(pattern, instructions):
     distance = 0
@@ -19,11 +19,10 @@ def rearrange(pattern, instructions):
     s = ''.join(sorted(instructions, key = lambda i: modified_pattern[i], reverse=True))
     return s
 
-print('Simple program:', move(PATTERN, 'roygbv') == 11)
-print('Long program:', move(PATTERN, rearrange(PATTERN, 'roygbvroygbvroygbv')) == 103)
-
 print(f'Day {DAY} of Advent of Code!')
 print('Testing...')
+print('Simple program:', move(PATTERN, 'roygbv') == 11)
+print('Long program:', move(PATTERN, rearrange(PATTERN, 'roygbvroygbvroygbv')) == 103)
 
 input_path = f"{os.getcwd()}\\{str(DAY).zfill(2)}\\inp"
 with open(input_path, mode='r', encoding='utf-8') as inp:

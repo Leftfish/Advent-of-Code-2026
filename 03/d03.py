@@ -21,7 +21,7 @@ def parse_data(data):
 
 def count_normal_squares(row_map, col_map):
     s = 0
-    for col in sorted(col_map):
+    for col in col_map:
         for row in row_map[col]:
             for corner in [c for c in row_map[col] if c > row]:
                 edge_len = corner - row
@@ -31,23 +31,24 @@ def count_normal_squares(row_map, col_map):
 
 def count_all_squares(row_map, col_map, grid):
     s = 0
-    visited = set()
-    for col in sorted(row_map):
+    for col in row_map:
         for row in row_map[col]:
             top_left = (col, row)
             corners = []
-            for candidate in [(c, col_map[c].keys()) for c in row_map.keys() if c > row]:
+            for candidate in [(c, col_map[c].keys()) for c in col_map.keys() if c > row]:
                 can_r, can_cs = candidate
                 for can_c in can_cs:
                     corners.append((can_c, can_r))
-            for top_right in sorted(corners):
+            for top_right in corners:
                 dx = top_right[0] - top_left[0]
                 dy = top_right[1] - top_left[1]
+                if dx < 0:
+                    continue
+
                 bot_left = (top_left[0] + dy, top_left[1] - dx)
                 bot_right = (top_right[0] + dy, top_right[1] - dx)
-                square = frozenset([top_left, top_right, bot_left, bot_right])
-                if square not in visited and bot_left in grid and bot_right in grid:
-                    visited.add(square)
+
+                if bot_left in grid and bot_right in grid:
                     s += 1
     return s
 

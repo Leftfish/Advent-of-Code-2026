@@ -25,4 +25,4 @@ Things I **L**earned, **R**evised or **I**mproved at in 2026, as well as AI usag
 
 * [Day 1 Python](01/d01.py) **N** : heapq.nlargest and heapq.smallest (**L**), Counter.most_common() (**L**)
 * [Day 2 Python](02/d02.py) **N** : modulo (**R**), sorting with a custom key (**R**)
-* [Day 3 Python](03/d03.py) **N** : finding diagonal squares on a 2D grid (**L**)
+* [Day 3 Python](03/d03.py) **U** : [AI used to refactor by simplifying square de-duplication] finding diagonal squares on a 2D grid (**L**)

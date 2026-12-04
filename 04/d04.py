@@ -17,22 +17,16 @@ def count_instructions(barcodes):
         # minimum instructions = 1 or the number of distinct colors
         # maximum instructions = the length of the barcode
         
-        for i in range(minimum, maximum):
-            global_check = []
-            idx_to_char = defaultdict(set)
+        for instr_len in range(minimum, maximum):
+            idx_to_color = defaultdict(set)
             for k, vs in indices.items():
-                letter_check = []
                 for v in vs:
-                    letter_check.append(barcode[v%i] in (k, '?'))
-                    idx_to_char[v%i].add(k)
-                letter_check.append(all(letter_check))
+                    idx_to_color[v %instr_len].add(k)
 
-            # letter_check: True if a given letter idx mod instruction length would match with itself or ?
-            # global_check: checks if the test works for all letters
-            # idx_to_char: allows to check if we might have duplicate letters in the same position
+            # idx_to_color: allows to check if we might have duplicate letters in the same position
             
-            if all(global_check) and all([len(x) == 1 for x in idx_to_char.values()]):
-                result += i
+            if all([len(color) == 1 for color in idx_to_color.values()]):
+                result += instr_len
                 break
 
     return result

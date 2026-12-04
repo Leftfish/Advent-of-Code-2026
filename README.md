@@ -21,8 +21,11 @@ Self-imposed rules for LLM usage:
 6) AI may be used more freely to improve the solution after getting a star, if that amounts to me learning something new.
 7) AI-generated code must be re-written to understand what each line does, so no blatant copy-pasting.
 
+I needed additional test cases provided by AoC redditors to get over the hump on Day 4 (part 1).
+
 Things I **L**earned, **R**evised or **I**mproved at in 2026, as well as AI usage log (**H** when it helped get at least one star, **U** when I used it to upgrade the solution after getting the stars without AI, **N** when no AI tools were used):
 
 * [Day 1 Python](01/d01.py) **N** : heapq.nlargest and heapq.smallest (**L**), Counter.most_common() (**L**)
 * [Day 2 Python](02/d02.py) **N** : modulo (**R**), sorting with a custom key (**R**)
 * [Day 3 Python](03/d03.py) **U** (LLM used to refactor by simplifying square de-duplication): finding diagonal squares on a 2D grid (**L**)
+* [Day 4 Python](04/d04.py) **N** : modulo (**R**), that you do not have to generate everything that you count (**R**)

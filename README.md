@@ -29,3 +29,4 @@ Things I **L**earned, **R**evised or **I**mproved at in 2026, as well as AI usag
 * [Day 2 Python](02/d02.py) **N** : modulo (**R**), sorting with a custom key (**R**)
 * [Day 3 Python](03/d03.py) **U** (LLM used to refactor by simplifying square de-duplication): finding diagonal squares on a 2D grid (**L**)
 * [Day 4 Python](04/d04.py) **N** : modulo (**R**), that you do not have to generate everything that you count (**R**)
+* [Day 5 Python](05/d05.py) **N** : iterative DFS (**R**)

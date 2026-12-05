@@ -3,25 +3,21 @@ import os
 DAY = 5
 
 def parse_data(data):
-    return data.split(' ')
+    return [b[1:-1] for b in data.split()]
 
 def run_instruction(raw_instruction, val):
-    v = str(val)
     if 'bksp' in raw_instruction:
-        return 0 if len(v) == 1 else int(v[:-1])
+        return val // 10
     elif 'oct' in raw_instruction:
         return int(oct(val)[2:])
     elif '->' in raw_instruction:
-        cur, new = raw_instruction[1:-1].split('->')
-        return int(v.replace(str(cur), str(new)))
+        return int(str(val).replace(*raw_instruction.split('->')))
     elif '/' in raw_instruction:
-        divisor = int(raw_instruction[2:-1])
-        return val // divisor
+        return val // int(raw_instruction[1:])
     elif '*' in raw_instruction:
-        multiplier = int(raw_instruction[2:-1])
-        return val * multiplier
+        return val * int(raw_instruction[1:])
     else:
-        return int(str(val) + str(int(raw_instruction[1:-1])))
+        return 10 * val + int(raw_instruction)
 
 def dfs_with_max_depth(instructions, max_depth):
     visited = set()

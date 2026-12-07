@@ -31,4 +31,4 @@ Things I **L**earned, **R**evised or **I**mproved at in 2026, as well as AI usag
 * [Day 4 Python](04/d04.py) **N** : modulo (**R**), that you do not have to generate everything that you count (**R**)
 * [Day 5 Python](05/d05.py) **N** : iterative DFS (**R**)
 * [Day 6 Python](06/d06.py) **N** : iterative BFS (**R**), numpy in-built array rotations and flips (**R**)
-* [Day 7 Python](07/d07.py) **N** : recursion (**R**) for part 1, part 2 involves linear algebra and will have to wait
+* [Day 7 Python](07/d07.py) **H** (LLM used to understand how to turn the input into proper matrices that can be fed into numpy.linalg): recursion (**R**) for part 1 that I did myself, linear equations (**L**) for part 2 which, another time, was WAY above my weight category

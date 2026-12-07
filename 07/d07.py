@@ -26,8 +26,8 @@ def where_is(place, coords):
         p1, p2 = re.findall(r'(\w+) and (\w+)', point)[0]
         ref_1 = where_is(p1, coords)
         ref_2 = where_is(p2, coords)
-        i = (ref_1[0] + ref_2[0]) // 2
-        j = (ref_1[1] + ref_2[1]) // 2
+        i = (ref_1[0] + ref_2[0]) / 2
+        j = (ref_1[1] + ref_2[1]) / 2
         return (i, j)
 
 TEST_DATA = '''A is at 10606,13707

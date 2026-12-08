@@ -1,0 +1,66 @@
+Step 11:
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccd
+          ^^^^^^^^^^^                                       vvvvvvvvvvv
+str  a b c d e a c b e d c c a e d e b c a e c d e b c a a c c d e b c d e a c c d e b b e d e a c c d e a c b e d e a c c d c e a c b e d e a c c
+iter 0 0 0 0 0 1 2 2 3 3 3 4 4 4 4 5 5 5 5 5 6 6 6 6 6 6 7 7 7 7 7 7 7 8 8 8 8 8 8 8 8 9 9 9 9 9 9 9 9 9
+idx  0 1 2 3 4 5 6 7 8 910111213141516171819202122232425262728293031323334353637383940414243444546474849
+
+               1   3     6      10        15          21            28              36                45
+		  
+which tr       1   2     3       4         5           6             7               8                 9
+		        
+a zatem koniec n'tej iteracji jest na n'tej liczbie trójkątnej.
+n'ta iteracja kopiuje z...NIE Z ITERACJI, TYLKO Z KTÓREGO N
+
+ 1 rząd kopiuje z 0
+ 2 rząd kopiuje z 0
+ 3 rząd kopiuje z 0
+ 4 rząd kopiuje z 0-1-2
+ 5 rząd kopiuje z 0-1-2-3
+ 6 rząd kopiuje z   1-2-3
+ 7 rząd kopiuje z     2-3-4
+ 8 rząd kopiuje z     2-3-4
+ 9 rząd kopiuje z       3-4-5
+10 rząd kopiuje z       3-4-5
+11 rząd kopiuje z       3-4-5-6
+12 rząd kopiuje z         4-5-6     
+13 rząd kopiuje z         4...?
+14 rząd kopiuje z         4...?
+15 rząd kopiuje z         4...?
+16 rząd kopiuje z           5-?
+
+do rządu 3 kopiujemy z seeda
+ale seed ma tu 5 pkt, to dlatego
+co gdyby seed był dłuższy 
+pomartwy się tym później
+
+do końca długości seeda kopiuje z seeda!!!
+potem od offsetu == długość seeda, czyli dodajemy 5
+   1  (        1) od 1-3
+ 2-3  (kolejne 2) od 2-4
+ 4-6  (kolejne 3) od 3
+ 7-10 (kolejne 4) od 4
+11-16 (kolejne 5) od 5
+17-23 (kolejne 6) od 6 
+
+# https://www.reddit.com/r/adventofcode/comments/1yftwup/2026_day_8_part_2_a_request_for_a_hint/
+"If it was the ith character of segment N, it will also be in position 2 * N - i in the string"
+
+
+odwrócenie wzoru na liczby trójkątne
+m = (sqrt(8n+1) - 1) / 2
+w każdym kroku mamy dodane n liter, gdzie n jest kolejną liczbą naturalną
+
+
+# https://www.reddit.com/r/adventofcode/comments/1yfzghu/2026_day_8_word_pass/
+szukamy litery k w tej grupie, indeksowanej od 0
+
+ta litera jest kopią litery o indeksie j, gdzie j = 2n - 2 - k (2 * numer kroku, czyli 2 * która to liczba trójkątna w danym miejscu stringu minus dwa minus indeks (bo odwrócenie stringu)
+
+jeśli mamy indeks i, to jak policzyć n
+
+TO KTÓRY TO DODATEK LICZYMY PATRZĄC NA INDEKS STRINGA I ROBIĄC OFFSET NA DŁUGOŚĆ SEEDA
+n = lambda i, SL: (1 + isqrt(8 * (i - SL) + 1)) // 2
+
+k = i - długość_seeda - n(n-1)/2 = indeks (z offsetem na seed) minus aktualna liczba trójkątna
+j = 2n - 2 - k

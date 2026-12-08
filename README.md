@@ -21,7 +21,7 @@ Self-imposed rules for LLM usage:
 6) AI may be used more freely to improve the solution after getting a star, if that amounts to me learning something new.
 7) AI-generated code must be re-written to understand what each line does, so no blatant copy-pasting.
 
-I needed additional test cases provided by AoC redditors to get over the hump on Day 4 (part 1).
+I needed additional test cases provided by AoC redditors to get over the hump on Day 4 (part 1). Without the Reddit community, I would not make it through the puzzles requiring solving systems of linear equations (Day 7 part 2) or manipulating triangular numbers (Day 8 part 2).
 
 Things I **L**earned, **R**evised or **I**mproved at in 2026, as well as AI usage log (**H** when it helped get at least one star, **U** when I used it to upgrade the solution after getting the stars without AI, **N** when no AI tools were used):
 
@@ -32,3 +32,4 @@ Things I **L**earned, **R**evised or **I**mproved at in 2026, as well as AI usag
 * [Day 5 Python](05/d05.py) **N** : iterative DFS (**R**)
 * [Day 6 Python](06/d06.py) **N** : iterative BFS (**R**), numpy in-built array rotations and flips (**R**)
 * [Day 7 Python](07/d07.py) **H** (LLM used to understand how to turn the input into proper matrices that can be fed into numpy.linalg): recursion (**R**) for part 1 that I did myself, linear equations (**L**) for part 2 which, another time, was WAY above my weight category
+* [Day 8 Python](08/d08.py) **N** : that you don't have to generate everything that you count (**R**), triangular numbers (**I**), but I really needed help with this one. Noticing that triangular numbers are the key was one thing. Figuring out how to use them to get the solution was a completely different story. I decided to commit [my notes](08/notes) as a memento.
